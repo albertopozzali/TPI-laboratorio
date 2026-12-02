@@ -18,6 +18,11 @@ async function fetchData(url){
 const arrayData = await fetchData(datasetURL);
 console.table(arrayData);
 
+const dateFormattate = arrayData.map((item) => ({
+  ...item,
+  Data: new Date(item["Data"]).toLocaleDateString("it-IT"),
+}));
+
 // Creiamo una tabella HTML per visualizzare i dati 
 function renderTable(arrayData){
   let rows = "";
