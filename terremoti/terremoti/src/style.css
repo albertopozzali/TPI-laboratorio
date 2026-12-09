@@ -294,3 +294,20 @@ code {
     border-right-color: var(--border);
   }
 }
+
+#layout {
+  display: flex;
+  gap: 12px;
+  height: 500px;
+}
+
+#app {
+  width: 35%;
+  height: 100%;
+  overflow-y: auto;
+}
+
+#map {
+  width: 65%;
+  height: 100%;
+}
